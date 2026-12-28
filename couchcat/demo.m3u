@@ -1,0 +1,15 @@
+#EXTM3U
+# Couchcat demo playlist, for testing the app.
+# All films are open movies by the Blender Foundation (blender.org), under Creative Commons Attribution:
+#   Big Buck Bunny  (c) 2008 Blender Foundation - peach.blender.org - CC BY 3.0
+#   Sintel          (c) 2010 Blender Foundation - durian.blender.org - CC BY 3.0
+#   Tears of Steel  (c) 2012 Blender Foundation - mango.blender.org - CC BY 3.0
+#   Elephants Dream (c) 2006 Blender Foundation / Netherlands Media Art Institute - orange.blender.org - CC BY 2.5
+#EXTINF:-1 group-title="Animation",Big Buck Bunny
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 group-title="Animation",Sintel
+https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4
+#EXTINF:-1 group-title="Animation",Elephants Dream
+https://archive.org/download/ElephantsDream/ed_hd_512kb.mp4
+#EXTINF:-1 group-title="Live action",Tears of Steel
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
